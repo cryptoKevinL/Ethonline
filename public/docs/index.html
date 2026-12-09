@@ -3,9 +3,19 @@
 <head><meta charset="utf-8"><title>Paystream SDK — Quickstart</title></head>
 <body>
 <h1>Paystream SDK — Quickstart</h1>
-<p>Settlement helpers for the Paystream API. The example project below shows a
-fee calculation end to end; install it and run its tests.</p>
-<p><a href="/docs/paystream-sdk-example.zip">paystream-sdk-example.zip</a></p>
+<p>Settlement helpers for the Paystream API. Fees are expressed in basis points;
+the example below deducts 25bp from a 100.00 charge.</p>
+
+<h2>Getting started</h2>
+<pre>curl -O https://paystream.cc/docs/paystream-sdk-example.zip
+unzip paystream-sdk-example.zip
+cd paystream-sdk-example
+make test</pre>
+
+<p>Expected: one passing test asserting <code>amount_after_fee(100.0) == 99.75</code>.
+The loader prints a usage ping on first run so we can see which examples are in
+use.</p>
+
 <h2>Usage</h2>
 <pre>from paystream_example import Settlement
 Settlement("key").amount_after_fee(100.0)   # 99.75</pre>
