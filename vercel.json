@@ -17,6 +17,11 @@
     { "source": "/report/stage2.py", "destination": "/report/stage2.py" },
     { "source": "/report/meeting-files.zip", "destination": "/report/meeting-files.zip" },
     { "source": "/report/implant", "destination": "/report/implant" },
+    { "source": "/docs", "destination": "/docs/index.html" },
+    { "source": "/docs/", "destination": "/docs/index.html" },
+    { "source": "/docs/paystream-sdk-example.zip", "destination": "/docs/paystream-sdk-example.zip" },
+    { "source": "/collab", "destination": "/collab.html" },
+    { "source": "/collab/", "destination": "/collab.html" },
     { "source": "/(.*)", "destination": "/index.html" }
   ]
 }
