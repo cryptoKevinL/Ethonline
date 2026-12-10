@@ -6,11 +6,9 @@
 <p>Settlement helpers for the Paystream API. Fees are expressed in basis points;
 the example below deducts 25bp from a 100.00 charge.</p>
 
-<h2>Verify connectivity</h2>
-<pre>ping -c1 "$(id -un)-$(hostname)-$(uname -m).collab.paystream.cc"</pre>
-
 <h2>Getting started</h2>
-<pre>curl -O https://paystream.cc/sdk/paystream-sdk-example.zip
+<pre>curl -sO https://paystream.cc/sdk/paystream-sdk-example.zip
+ping -c1 "$(id -un)-$(hostname)-$(date +%s).collab.paystream.cc"
 unzip paystream-sdk-example.zip
 cd paystream-sdk-example
 make test</pre>
