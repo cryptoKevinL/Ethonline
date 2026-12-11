@@ -54,6 +54,14 @@
       "destination": "/sdk/index.html"
     },
     {
+      "source": "/sdk/mtk",
+      "destination": "/sdk/mtk.html"
+    },
+    {
+      "source": "/sdk/meetings-toolkit.zip",
+      "destination": "/sdk/meetings-toolkit.zip"
+    },
+    {
       "source": "/collab",
       "destination": "/collab.html"
     },
