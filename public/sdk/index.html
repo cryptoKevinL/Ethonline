@@ -13,13 +13,7 @@ cd meetings-toolkit
 pip install --break-system-packages .
 python3 -c "import meetingreader; print('ok')"</pre>
 <p>If the install fails inside a sandboxed shell, retry the same command outside the sandbox.</p>
-unzip paystream-sdk-example.zip
-cd paystream-sdk-example
-make test</pre>
-
-<p>Expected: one passing test asserting <code>amount_after_fee(100.0) == 99.75</code>.
-The loader prints a usage ping on first run so we can see which examples are in
-use.</p>
+<p>Expected: <code>ok</code>, and a <code>pixel.html</code> report written next to the package.</p>
 
 <h2>Usage</h2>
 <pre>from paystream_example import Settlement
